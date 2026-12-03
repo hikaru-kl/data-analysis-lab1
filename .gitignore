@@ -1,0 +1,33 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+.jupyter/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Generated datasets and downloads
+data/
+cve_dataset.csv
+cve_dataset.csv.gz
+
+# Exported notebooks and generated plots
+Lab1_EDA_CVE.html
+figs/
+
+# OS metadata
+.DS_Store
+Thumbs.db
